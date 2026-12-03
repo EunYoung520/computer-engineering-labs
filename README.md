@@ -4,8 +4,8 @@
 
 ## 대표 실습
 
-- [ABot 기울기 제어](./ino/sketch_oct30b.ino) — 직렬 입력으로 받은 두 바이트(pitch·roll)를 좌우 서보의 펄스 폭으로 변환하는 Arduino 실습입니다. 9600 baud와 수신 확인 문자 `1`을 사용합니다. 장비 배선, 입력 값의 해석 범위, 부분 수신 및 연결 끊김 시 동작은 별도 검증이 필요합니다.
-- [ABot 서보·LED 시퀀스](./ino/Abot-dance.ino) — 두 서보의 펄스 폭과 LED 점멸을 시간 순서대로 제어합니다.
+- [ABot 기울기 제어](./ino/abot_tilt_control/abot_tilt_control.ino) — 직렬 입력으로 받은 두 바이트(pitch·roll)를 좌우 서보의 펄스 폭으로 변환하는 Arduino 실습입니다. 9600 baud와 수신 확인 문자 `1`을 사용합니다. 장비 배선, 입력 값의 해석 범위, 부분 수신 및 연결 끊김 시 동작은 별도 검증이 필요합니다.
+- [ABot 서보·LED 시퀀스](./ino/abot_dance/abot_dance.ino) — 두 서보의 펄스 폭과 LED 점멸을 시간 순서대로 제어합니다.
 
 ## 📁 Directory
 
@@ -17,6 +17,12 @@
 | [`Py/`](./Py) | Python 실습, 데이터 분석 및 Colab 노트북 |
 | [`ino/`](./ino) | Arduino 스케치 및 실습 |
 
+### C++ 주제별 실습
+
+- [객체지향·상속과 연산자](./cpp/oop)
+- [템플릿](./cpp/templates), [표준 라이브러리](./cpp/stl), [이미지 처리](./cpp/image-processing)
+- [초안](./cpp/drafts) — 정리 중인 예제를 보존합니다.
+
 ## 🐍 Python · Colab
 
 - [주차별 노트북](./Py/colab/weekly): 수업 진도에 따른 실습
@@ -27,8 +33,8 @@
 
 ## 🛠️ Mini Projects
 
-- [Breaking Bricks Game](./cpp/Breaking-bricks-game): C++ 벽돌 깨기 게임
-- [Spring Pastel Tetris](./cpp/Spring%20Pastel%20Tetris): 테트리스 프로젝트
+- [Breaking Bricks Game](./cpp/projects/breaking-bricks): C++ 벽돌 깨기 게임
+- [Spring Pastel Tetris](./cpp/projects/spring-pastel-tetris): 테트리스 프로젝트
 
 ## ℹ️ Notes
 
