@@ -12,12 +12,12 @@
 
 ## 파일
 
-- [도서 대출 정제와 신경망 순전파](./%EB%8F%84%EC%84%9C%20%EB%8C%80%EC%B6%9C%20%EC%A0%95%EC%A0%9C%EC%99%80%20%EC%8B%A0%EA%B2%BD%EB%A7%9D%20%EC%88%9C%EC%A0%84%ED%8C%8C.py): 노트북의 풀이를 실행 가능한 Python 스크립트로 정리한 파일
+- [도서 대출 정제와 신경망 순전파](./library_loan_cleaning_and_forward_pass.py): 노트북의 풀이를 실행 가능한 Python 스크립트로 정리한 파일
 
 ## 실행
 
 ```bash
 pip install pandas numpy
-python "도서 대출 정제와 신경망 순전파.py"
+python "library_loan_cleaning_and_forward_pass.py"
 ```
 

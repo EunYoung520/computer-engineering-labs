@@ -1,6 +1,6 @@
 """빅데이터분석입문 과제 2: 도서 대출 데이터 정리 및 순전파 실습.
 
-필요 파일: 도서 대출 실습 데이터.csv (실행 디렉터리에 위치)
+필요 파일: library_loans.csv (실행 디렉터리에 위치)
 필요 패키지: pandas, numpy
 """
 
@@ -9,7 +9,7 @@ import numpy as np
 
 
 # 1. 원본 데이터 점검
-loans = pd.read_csv("도서 대출 실습 데이터.csv", encoding="utf-8")
+loans = pd.read_csv("library_loans.csv", encoding="utf-8")
 print(loans.head(5))
 print(f"원본 행: {len(loans)}")
 print("열별 결측값 수")

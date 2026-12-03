@@ -1,31 +1,31 @@
 # 빅데이터분석 활용 기초
 
-1~14주차 자료 중 저장소에 있는 실습과 소감이 포함된 추가 연습문제를 모았습니다. 일부 Colab 예제는 외부 이미지, 지하철 승하차 CSV 또는 Drive 설정이 필요합니다. 저장소에 포함된 공용 CSV는 [빅데이터분석 입문의 데이터 폴더](../%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D%20%EC%9E%85%EB%AC%B8/%EB%8D%B0%EC%9D%B4%ED%84%B0)에 있습니다.
+1~14주차 자료 중 저장소에 있는 실습과 소감이 포함된 추가 연습문제를 모았습니다. 일부 Colab 예제는 외부 이미지, 지하철 승하차 CSV 또는 Drive 설정이 필요합니다. 저장소에 포함된 공용 CSV는 [빅데이터분석 입문의 데이터 폴더](../%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D%20%EC%9E%85%EB%AC%B8/data)에 있습니다.
 
 ## 데이터 처리
 
-- [05. NumPy 배열과 인덱싱](./%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%B2%98%EB%A6%AC/05.%20NumPy%20%EB%B0%B0%EC%97%B4%EA%B3%BC%20%EC%9D%B8%EB%8D%B1%EC%8B%B1.ipynb)
-- [06. Pandas Series·DataFrame과 파일 입출력](./%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%B2%98%EB%A6%AC/06.%20Pandas%20Series%C2%B7DataFrame%EA%B3%BC%20%ED%8C%8C%EC%9D%BC%20%EC%9E%85%EC%B6%9C%EB%A0%A5.ipynb)
-- [07. Pandas 정렬·집계와 타이타닉](./%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%B2%98%EB%A6%AC/07.%20Pandas%20%EC%A0%95%EB%A0%AC%C2%B7%EC%A7%91%EA%B3%84%EC%99%80%20%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89.ipynb)
-- [타이타닉·붓꽃 연습문제와 소감](./%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%B2%98%EB%A6%AC/%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89%C2%B7%EB%B6%93%EA%BD%83%20%EC%97%B0%EC%8A%B5%EB%AC%B8%EC%A0%9C%EC%99%80%20%EC%86%8C%EA%B0%90.ipynb)
+- [05. NumPy 배열과 인덱싱](./data-processing/05-numpy-arrays-and-indexing.ipynb)
+- [06. Pandas Series·DataFrame과 파일 입출력](./data-processing/06-pandas-and-file-io.ipynb)
+- [07. Pandas 정렬·집계와 타이타닉](./data-processing/07-pandas-sorting-aggregation-and-titanic.ipynb)
+- [타이타닉·붓꽃 연습문제와 소감](./data-processing/titanic-and-iris-exercises-and-reflection.ipynb)
 
 ## 머신러닝
 
-- [12. 머신러닝과 선형 회귀](./%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/12.%20%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D%EA%B3%BC%20%EC%84%A0%ED%98%95%20%ED%9A%8C%EA%B7%80.ipynb)
-- [14. 타이타닉 분류와 비지도 학습](./%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D/14.%20%ED%83%80%EC%9D%B4%ED%83%80%EB%8B%89%20%EB%B6%84%EB%A5%98%EC%99%80%20%EB%B9%84%EC%A7%80%EB%8F%84%20%ED%95%99%EC%8A%B5.ipynb)
+- [12. 머신러닝과 선형 회귀](./machine-learning/12-machine-learning-and-linear-regression.ipynb)
+- [14. 타이타닉 분류와 비지도 학습](./machine-learning/14-titanic-classification-and-unsupervised-learning.ipynb)
 
 ## 분석 프로젝트
 
-- [10. 서울 코로나19 데이터 분석](./%EB%B6%84%EC%84%9D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/10.%20%EC%84%9C%EC%9A%B8%20%EC%BD%94%EB%A1%9C%EB%82%9819%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%B6%84%EC%84%9D.ipynb)
-- [11. 서울 지하철 승하차 분석](./%EB%B6%84%EC%84%9D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/11.%20%EC%84%9C%EC%9A%B8%20%EC%A7%80%ED%95%98%EC%B2%A0%20%EC%8A%B9%ED%95%98%EC%B0%A8%20%EB%B6%84%EC%84%9D.ipynb)
+- [10. 서울 코로나19 데이터 분석](./analysis-projects/10-seoul-covid19-analysis.ipynb)
+- [11. 서울 지하철 승하차 분석](./analysis-projects/11-seoul-subway-ridership.ipynb)
 
 ## 시각화
 
-- [09. 탐색적 데이터 분석과 시각화](./%EC%8B%9C%EA%B0%81%ED%99%94/09.%20%ED%83%90%EC%83%89%EC%A0%81%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EB%B6%84%EC%84%9D%EA%B3%BC%20%EC%8B%9C%EA%B0%81%ED%99%94.ipynb)
+- [09. 탐색적 데이터 분석과 시각화](./visualization/09-exploratory-data-analysis-and-visualization.ipynb)
 
 ## 파이썬 기초
 
-- [01. 표준 입출력과 연산](./%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%EA%B8%B0%EC%B4%88/01.%20%ED%91%9C%EC%A4%80%20%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC%20%EC%97%B0%EC%82%B0.ipynb)
-- [02. 문자열과 리스트](./%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%EA%B8%B0%EC%B4%88/02.%20%EB%AC%B8%EC%9E%90%EC%97%B4%EA%B3%BC%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.ipynb)
-- [03. 조건문과 반복문](./%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%EA%B8%B0%EC%B4%88/03.%20%EC%A1%B0%EA%B1%B4%EB%AC%B8%EA%B3%BC%20%EB%B0%98%EB%B3%B5%EB%AC%B8.ipynb)
-- [04. 함수와 변수 스코프](./%ED%8C%8C%EC%9D%B4%EC%8D%AC%20%EA%B8%B0%EC%B4%88/04.%20%ED%95%A8%EC%88%98%EC%99%80%20%EB%B3%80%EC%88%98%20%EC%8A%A4%EC%BD%94%ED%94%84.ipynb)
+- [01. 표준 입출력과 연산](./python-basics/01-standard-io-and-operators.ipynb)
+- [02. 문자열과 리스트](./python-basics/02-strings-and-lists.ipynb)
+- [03. 조건문과 반복문](./python-basics/03-conditionals-and-loops.ipynb)
+- [04. 함수와 변수 스코프](./python-basics/04-functions-and-variable-scope.ipynb)
